@@ -29,7 +29,7 @@ java {
 dependencies {
     api("com.github.Brendan-Black.black-java:lib:1.3.6")
     errorprone("com.google.errorprone:error_prone_core:2.52.0")
-    errorprone("com.uber.nullaway:nullaway:0.14.3")
+    errorprone("com.uber.nullaway:nullaway:0.14.4")
 }
 
 // The sources keep their plain-javac layout: src/ and test/. test/PseudoTv.java isn't compiled: the end-to-end test
