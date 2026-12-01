@@ -28,7 +28,7 @@ java {
 // lib has black.TypedString, which the public types implement. Error Prone and NullAway are build-time only.
 dependencies {
     api("com.github.Brendan-Black.black-java:lib:1.3.6")
-    errorprone("com.google.errorprone:error_prone_core:2.52.0")
+    errorprone("com.google.errorprone:error_prone_core:2.53.0")
     errorprone("com.uber.nullaway:nullaway:0.14.3")
 }
 
